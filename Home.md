@@ -2,7 +2,7 @@
 
 ## Documentation language / Sprache der Dokumentation
 
-- [Deutsch](Startseite-DE)
 - [English](Home-EN)
+- [Deutsch](Startseite-DE)
 
 Choose a language to open the complete documentation.
