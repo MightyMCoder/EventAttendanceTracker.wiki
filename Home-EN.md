@@ -2,7 +2,7 @@
 
 [Deutsche Dokumentation](Startseite-DE)
 
-The plugin manages attendance for individual events and entire calendars in Admidio 5.
+The plugin manages attendance for individual events and entire calendars in Admidio 5. A configuration connects expected roles with events and stores the participation status for every expected member.
 
 ## Contents
 
