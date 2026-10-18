@@ -1,15 +1,27 @@
-### Allgemein
-- [Startseite](Home)
-- [Installation und Update](Installation-und-Update)
-- [Schnellstart](Schnellstart)
+### Deutsch
+- [Startseite](Startseite-DE)
+- [Installation und Update](Installation-und-Update-DE)
+- [Schnellstart](Schnellstart-DE)
 
 ### Nutzung
-- [Konfigurationen und Termine](Konfigurationen-und-Termine)
-- [Anwesenheit erfassen](Anwesenheit-erfassen)
-- [Selbstentschuldigung](Selbstentschuldigung)
+- [Konfigurationen und Termine](Konfigurationen-und-Termine-DE)
+- [Anwesenheit erfassen](Anwesenheit-erfassen-DE)
+- [Selbstentschuldigung](Selbstentschuldigung-DE)
 
 ### Verwaltung
-- [Rollen und Berechtigungen](Rollen-und-Berechtigungen)
-- [Automatisierung](Automatisierung)
-- [Auswertungen und Export](Auswertungen-und-Export)
-- [Einstellungen und FAQ](Einstellungen-und-FAQ)
+- [Rollen und Berechtigungen](Rollen-und-Berechtigungen-DE)
+- [Automatisierung](Automatisierung-DE)
+- [Auswertungen und Export](Auswertungen-und-Export-DE)
+- [Einstellungen und FAQ](Einstellungen-und-FAQ-DE)
+
+### English
+- [Home](Home-EN)
+- [Installation and updates](Installation-and-Updates-EN)
+- [Quick start](Quick-Start-EN)
+- [Configurations and events](Configurations-and-Events-EN)
+- [Recording attendance](Recording-Attendance-EN)
+- [Roles and permissions](Roles-and-Permissions-EN)
+- [Self-excuse](Self-Excuse-EN)
+- [Automation](Automation-EN)
+- [Reports and export](Reports-and-Export-EN)
+- [Settings and FAQ](Settings-and-FAQ-EN)
