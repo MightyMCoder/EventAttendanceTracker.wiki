@@ -16,6 +16,7 @@
 
 - [Roles and permissions](Roles-and-Permissions-EN)
 - [Automation](Automation-EN)
+- [Editing locks](Editing-Locks-EN)
 - [Reports and export](Reports-and-Export-EN)
 - [Settings and FAQ](Settings-and-FAQ-EN)
 
@@ -39,5 +40,6 @@
 
 - [Rollen und Berechtigungen](Rollen-und-Berechtigungen-DE)
 - [Automatisierung](Automatisierung-DE)
+- [Bearbeitungssperren](Bearbeitungssperren-DE)
 - [Auswertungen und Export](Auswertungen-und-Export-DE)
 - [Einstellungen und FAQ](Einstellungen-und-FAQ-DE)

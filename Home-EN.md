@@ -13,5 +13,6 @@ The plugin manages attendance for individual events and entire calendars in Admi
 - [Roles and permissions](Roles-and-Permissions-EN)
 - [Self-excuse](Self-Excuse-EN)
 - [Automation](Automation-EN)
+- [Editing locks](Editing-Locks-EN)
 - [Reports and export](Reports-and-Export-EN)
 - [Settings and FAQ](Settings-and-FAQ-EN)

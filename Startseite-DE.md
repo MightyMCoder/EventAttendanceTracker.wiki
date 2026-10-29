@@ -13,6 +13,7 @@ Das Plugin verwaltet Anwesenheiten für einzelne Termine und ganze Kalender in A
 - [Rollen und Berechtigungen](Rollen-und-Berechtigungen-DE)
 - [Selbstentschuldigung](Selbstentschuldigung-DE)
 - [Automatisierung](Automatisierung-DE)
+- [Bearbeitungssperren](Bearbeitungssperren-DE)
 - [Auswertungen und Export](Auswertungen-und-Export-DE)
 - [Einstellungen und FAQ](Einstellungen-und-FAQ-DE)
 
